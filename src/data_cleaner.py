@@ -9,7 +9,7 @@ class DiabetesDataCleaner:
     def handle_biological_zeros(self, df):
         """Replace biologically impossible zeros with NaN."""
         df_clean = df.copy()
-        print("🔄 Handling biological zeros...")
+        print(" Handling biological zeros...")
         for col in self.zero_invalid_cols:
             zero_count = (df_clean[col] == 0).sum()
             if zero_count > 0:
